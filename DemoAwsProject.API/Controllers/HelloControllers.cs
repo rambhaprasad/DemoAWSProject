@@ -7,8 +7,13 @@ namespace DemoAwsProject.API.Controllers;
 public class HelloController : ControllerBase
 {
      [HttpGet("{name}")]
-    public IActionResult Get()
+    public IActionResult Get(string? name)
     {
-        return Ok($"Hello ");
+        if (string.IsNullOrWhiteSpace(name))
+        {
+            return BadRequest("Name cannot be empty");
+        }
+
+        return Ok($"Hello {name}");
     }
 }
