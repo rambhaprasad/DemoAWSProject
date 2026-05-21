@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DemoAwsProject.API/DemoAwsProject.API.csproj" />
+  <Project Path="DemoAwsProject.Test/DemoAwsProject.Test.csproj" />
+</Solution>

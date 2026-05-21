@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\DemoAwsProject.API",
+    "\\DemoAwsProject.API\\Controllers",
+    "\\DemoAwsProject.API\\Properties",
+    "\\DemoAwsProject.API\\Services",
+    "\\DemoAwsProject.Test",
+    "\\DemoAwsProject.Test\\Controllers",
+    "\\DemoAwsProject.Test\\Services"
+  ],
+  "SelectedNode": "\\DemoAwsProject.Test\\obj",
+  "PreviewInSolutionExplorer": false
+}

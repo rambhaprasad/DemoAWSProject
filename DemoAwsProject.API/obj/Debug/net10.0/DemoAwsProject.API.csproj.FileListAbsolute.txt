@@ -1,0 +1,66 @@
+C:\Users\Rambha\DemoAwsProject\DemoAwsProject.API\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\Rambha\DemoAwsProject\DemoAwsProject.API\bin\Debug\net10.0\appsettings.json
+C:\Users\Rambha\DemoAwsProject\DemoAwsProject.API\bin\Debug\net10.0\DemoAwsProject.API.staticwebassets.endpoints.json
+C:\Users\Rambha\DemoAwsProject\DemoAwsProject.API\bin\Debug\net10.0\DemoAwsProject.API.exe
+C:\Users\Rambha\DemoAwsProject\DemoAwsProject.API\bin\Debug\net10.0\DemoAwsProject.API.deps.json
+C:\Users\Rambha\DemoAwsProject\DemoAwsProject.API\bin\Debug\net10.0\DemoAwsProject.API.runtimeconfig.json
+C:\Users\Rambha\DemoAwsProject\DemoAwsProject.API\bin\Debug\net10.0\DemoAwsProject.API.dll
+C:\Users\Rambha\DemoAwsProject\DemoAwsProject.API\bin\Debug\net10.0\DemoAwsProject.API.pdb
+C:\Users\Rambha\DemoAwsProject\DemoAwsProject.API\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\Rambha\DemoAwsProject\DemoAwsProject.API\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Users\Rambha\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\DemoAwsProject.API.csproj.AssemblyReference.cache
+C:\Users\Rambha\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Rambha\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\DemoAwsProject.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rambha\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\DemoAwsProject.API.AssemblyInfoInputs.cache
+C:\Users\Rambha\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\DemoAwsProject.API.AssemblyInfo.cs
+C:\Users\Rambha\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\DemoAwsProject.API.csproj.CoreCompileInputs.cache
+C:\Users\Rambha\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\DemoAwsProject.API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Rambha\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\DemoAwsProject.API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Rambha\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\Rambha\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\Rambha\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\Rambha\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\scopedcss\bundle\DemoAwsProject.API.styles.css
+C:\Users\Rambha\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\Rambha\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\Rambha\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\Rambha\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\Rambha\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\Rambha\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\DemoAwsP.8A90A4D6.Up2Date
+C:\Users\Rambha\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\DemoAwsProject.API.dll
+C:\Users\Rambha\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\refint\DemoAwsProject.API.dll
+C:\Users\Rambha\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\DemoAwsProject.API.pdb
+C:\Users\Rambha\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\DemoAwsProject.API.genruntimeconfig.cache
+C:\Users\Rambha\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\ref\DemoAwsProject.API.dll
+D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\bin\Debug\net10.0\appsettings.Development.json
+D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\bin\Debug\net10.0\appsettings.json
+D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\bin\Debug\net10.0\DemoAwsProject.API.staticwebassets.endpoints.json
+D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\bin\Debug\net10.0\DemoAwsProject.API.exe
+D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\bin\Debug\net10.0\DemoAwsProject.API.deps.json
+D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\bin\Debug\net10.0\DemoAwsProject.API.runtimeconfig.json
+D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\bin\Debug\net10.0\DemoAwsProject.API.dll
+D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\bin\Debug\net10.0\DemoAwsProject.API.pdb
+D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\bin\Debug\net10.0\Microsoft.AspNetCore.OpenApi.dll
+D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\bin\Debug\net10.0\Microsoft.OpenApi.dll
+D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\DemoAwsProject.API.csproj.AssemblyReference.cache
+D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\DemoAwsProject.API.GeneratedMSBuildEditorConfig.editorconfig
+D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\DemoAwsProject.API.AssemblyInfoInputs.cache
+D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\DemoAwsProject.API.AssemblyInfo.cs
+D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\DemoAwsProject.API.csproj.CoreCompileInputs.cache
+D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\DemoAwsProject.API.MvcApplicationPartsAssemblyInfo.cs
+D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\DemoAwsProject.API.MvcApplicationPartsAssemblyInfo.cache
+D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\scopedcss\bundle\DemoAwsProject.API.styles.css
+D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\staticwebassets.build.json
+D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\staticwebassets.development.json
+D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\swae.build.ex.cache
+D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\DemoAwsP.8A90A4D6.Up2Date
+D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\DemoAwsProject.API.dll
+D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\refint\DemoAwsProject.API.dll
+D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\DemoAwsProject.API.pdb
+D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\DemoAwsProject.API.genruntimeconfig.cache
+D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\ref\DemoAwsProject.API.dll

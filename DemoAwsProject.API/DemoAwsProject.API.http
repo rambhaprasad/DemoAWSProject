@@ -1,0 +1,6 @@
+@DemoAwsProject.API_HostAddress = http://localhost:5289
+
+GET {{DemoAwsProject.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
