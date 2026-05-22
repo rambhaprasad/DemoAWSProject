@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DemoAwsProject.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1a9cd0c9e6c8df2e8fecee553e036ecd33ca4135")]
 [assembly: System.Reflection.AssemblyProductAttribute("DemoAwsProject.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DemoAwsProject.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

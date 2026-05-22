@@ -64,3 +64,4 @@ D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\refint\De
 D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\DemoAwsProject.API.pdb
 D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\DemoAwsProject.API.genruntimeconfig.cache
 D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\ref\DemoAwsProject.API.dll
+D:\Dot Net Project\DemoAwsProject\DemoAwsProject.API\obj\Debug\net10.0\DemoAwsProject.API.sourcelink.json
